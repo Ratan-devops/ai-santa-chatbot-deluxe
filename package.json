@@ -1,0 +1,24 @@
+{
+  "name": "ai-santa-chatbot-deluxe",
+  "private": true,
+  "version": "2.0.0",
+  "type": "module",
+  "description": "SantaMind Deluxe — Enhanced Christmas AI Santa Studio with PNG Wish Card Studio, Budget & Task Tracker, Multi-Theme Winter Switcher & Personas",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@google/genai": "^2.30.0",
+    "lucide-react": "^0.511.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-markdown": "^10.0.1",
+    "remark-gfm": "^4.0.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.4.1",
+    "vite": "^6.2.0"
+  }
+}
